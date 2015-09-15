@@ -38,6 +38,7 @@ Following are a few tips for documentation writers:
 9.  If you have to use tables try to avoid using TABS in favour
     of SPACES. TABS only confuse the computer while building
     documentation and leads to unnecessary errors.
+10. If you want to check your rst format. There are many rst viewer online out there, for example [here](http://rst.ninjs.org/)
 
 Common tags used in the Documentation:
 --------------------------------------
